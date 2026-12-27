@@ -153,8 +153,8 @@
 
             <!-- Version bar -->
             <div class="version-bar">
-              <span class="version-badge">Version 2.3</span>
-              <span class="version-badge">Effective date: October 26, 2026</span>
+              <span class="version-badge">Version 2.4</span>
+              <span class="version-badge">Effective date: December 27, 2026</span>
             </div>
 
             <!-- 1. Overview -->
@@ -238,7 +238,7 @@
             <div class="policy-section">
               <h2>GDPR &amp; Consent Management</h2>
               <p>If you are located in the European Economic Area (EEA) or the United Kingdom, we are required under the General Data Protection Regulation (GDPR) to obtain your consent before showing personalized advertisements.</p>
-              <p>We use Google's User Messaging Platform (UMP) SDK to present a consent dialog when you first open the app. You may choose to:</p>
+              <p>Apps that show ads use Google's User Messaging Platform (UMP) SDK to present a consent dialog when you first open the app. You may choose to:</p>
               <ul>
                 <li>Accept personalized ads based on your interests</li>
                 <li>Decline and receive non-personalized ads only</li>
@@ -250,7 +250,7 @@
             <!-- 7b. App Tracking Transparency (iOS) -->
             <div class="policy-section">
               <h2>App Tracking Transparency (iOS)</h2>
-              <p>On iOS, our apps ask for your permission before accessing the device's advertising identifier (IDFA), using Apple's App Tracking Transparency framework. This prompt appears once, when you first open the app.</p>
+              <p>On iOS, our apps that show ads ask for your permission before accessing the device's advertising identifier (IDFA), using Apple's App Tracking Transparency framework. This prompt appears once, when you first open the app.</p>
               <ul>
                 <li><strong style="color:#ccc;">If you allow tracking:</strong> AdMob may use the advertising identifier to show ads relevant to your interests.</li>
                 <li><strong style="color:#ccc;">If you decline:</strong> the identifier is not accessed and you receive non-personalized ads only. The app remains fully playable — nothing is limited or withheld.</li>
@@ -339,6 +339,11 @@
                 </thead>
                 <tbody>
                   <tr>
+                    <td>2.4</td>
+                    <td>December 27, 2026</td>
+                    <td>Added app-specific notes for LockMyApp, and clarified that the consent and tracking prompts apply only to apps that show ads.</td>
+                  </tr>
+                  <tr>
                     <td>2.3</td>
                     <td>October 26, 2026</td>
                     <td>Added app-specific notes for Jarsweeper.</td>
@@ -424,6 +429,25 @@
             <div class="policy-section" id="app-notes">
               <h2>App-Specific Notes</h2>
               <p>The following notes describe data practices specific to each YKE Studios app, supplementing the general policy above.</p>
+
+              <!-- LockMyApp -->
+              <div class="app-note-card" id="lockmyapp" style="scroll-margin-top: 90px;">
+                <div class="app-note-header">
+                  <img src="/icon_lockmyapp.png" alt="LockMyApp icon" class="app-note-icon" />
+                  <div>
+                    <div class="app-note-name">LockMyApp - Pause &amp; Focus</div>
+                    <div class="app-note-sub">Screen Time &amp; App Blocker · iOS</div>
+                  </div>
+                </div>
+                <ul style="margin: 0; padding-left: 1.25rem;">
+                  <li style="color: #777; font-size: 0.92rem; line-height: 1.7;"><strong style="color:#ccc;">Data collected:</strong> None. LockMyApp has no account, no analytics and no server, and it sends us nothing.</li>
+                  <li style="color: #777; font-size: 0.92rem; line-height: 1.7;"><strong style="color:#ccc;">Data stored on your device:</strong> Your rules (name, type, hours, days, durations and the apps, categories or websites you chose), a running break, the day your streak started and the dates in the last 14 days on which a rule was broken, emergency exits started in the last 7 days, today's number of openings for rules with a growing wait, your appearance setting, and whether Pro is active.</li>
+                  <li style="color: #777; font-size: 0.92rem; line-height: 1.7;"><strong style="color:#ccc;">Screen Time access:</strong> With your permission, LockMyApp uses Apple's Screen Time framework (Family Controls) to block the apps, categories and websites you choose. Apple gives the app opaque tokens instead of names, so LockMyApp cannot tell which apps you picked. The usage report is drawn on your device by Apple's report component; the app cannot read or store those numbers. This data is never used for advertising and is never shared. You can withdraw the permission in iOS Settings at any time.</li>
+                  <li style="color: #777; font-size: 0.92rem; line-height: 1.7;"><strong style="color:#ccc;">Advertising:</strong> None. LockMyApp does not use Google AdMob, does not show ads and does not track you.</li>
+                  <li style="color: #777; font-size: 0.92rem; line-height: 1.7;"><strong style="color:#ccc;">In-app purchases:</strong> One-time "LockMyApp Pro" purchase only, no subscription. LockMyApp uses the App Store's built-in purchase system directly, with <strong style="color:#ccc;">no third-party purchase SDK or server</strong>. We never receive your payment details. Apart from the purchase, the app does not connect to the internet.</li>
+                  <li style="color: #777; font-size: 0.92rem; line-height: 1.7;"><strong style="color:#ccc;">In-app data deletion:</strong> Open the app → scroll to the bottom of the home screen → <strong style="color:#ccc;">"Delete all local data"</strong> → confirm. This deletes your rules, breaks, streak and emergency exit records. iOS can keep some entries in the device Keychain after an app is removed, so use this option before you uninstall. Your purchase and appearance setting are not affected.</li>
+                </ul>
+              </div>
 
               <!-- MoneyHub -->
               <div class="app-note-card">
